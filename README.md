@@ -2,9 +2,9 @@
 
 A wireless temperature and humidity monitor built from two Arduino Uno boards. One node reads a DHT11 sensor and sends the readings over 2.4 GHz radio (nRF24L01+). The other receives them, shows them on a 16×2 LCD and warns you if the link drops.
 
-*Microprocessors and Microcontrollers, Project 6, Fall 2026*
+*Microprocessors and Microcontrollers, Project, Fall 2026*
 
-**[Watch the demo (22 s)](media/demo.mp4)** · [Technical documentation](docs/Two-Node-WSN-Documentation.pdf) · [Slides](docs/Two_Node_Wireless_Sensor_Network.pptx)
+
 
 ## Contents
 
@@ -48,7 +48,7 @@ flowchart LR
 
 | Transmitter | Receiver |
 |---|---|
-| ![Transmitter node](docs/images/transmitter.jpg) | ![Receiver node](docs/images/receiver.jpg) |
+| ![Transmitter node](TX_photo.jpeg) | ![Receiver node](RX_photo.jpeg) |
 
 ## Hardware
 
